@@ -1,0 +1,59 @@
+
+/* Element selectors */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+h1 {
+    color: #ffffff;
+}
+
+h2 {
+    color: #234b70;
+}
+
+input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 18px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* ID selector */
+#page-header {
+    background-color: #234b70;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+/* Class selector */
+.expense-form {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 5px #ddd;
+}
+
+.expenses-list {
+    background-color: #e1f3e8;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px #ddd;
+}
+
+footer {
+    text-align: center;
+    margin-top: 25px;
+    color: #666;
+}
