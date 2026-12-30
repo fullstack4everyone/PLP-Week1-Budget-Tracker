@@ -1,0 +1,128 @@
+
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+/* Main heading */
+#page-header {
+    background-color: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+#page-header img {
+    border-radius: 50%;
+}
+
+/* Section styling */
+.add-expense-section,
+.expenses-section,
+.help-section,
+.video-section {
+    background-color: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+/* Form styling */
+.add-expense-section > form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input:not([type="submit"]),
+select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Input focus selector */
+input:focus,
+select:focus {
+    outline: 2px solid #2563eb;
+    border-color: #2563eb;
+}
+
+/* Button styling */
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Expense table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+/* Colored table header */
+thead {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* Alternating row colors */
+tbody tr:nth-child(even) {
+    background-color: #eaf0fa;
+}
+
+/* Table row hover effect */
+tbody tr:hover {
+    background-color: #dbeafe;
+}
+
+/* Descendant selector */
+.expenses-section td {
+    font-size: 14px;
+}
+
+/* Details styling */
+summary {
+    cursor: pointer;
+    font-weight: bold;
+    padding: 10px;
+}
+
+details p {
+    padding: 10px;
+}
+
+/* Video styling */
+iframe {
+    max-width: 100%;
+    border: none;
+    border-radius: 8px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #666;
+}
