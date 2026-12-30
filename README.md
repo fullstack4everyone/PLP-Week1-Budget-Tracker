@@ -1,43 +1,64 @@
 
-# PLP Week 3 Budget Tracker
+# SpendWise Dashboard
 
 ## Project Overview
-The Personal Budget Tracker is a simple web application that helps users organize and view their daily expenses.
+SpendWise is a personal finance dashboard designed to help users view and organize their monthly expenses.
 
-This project builds on the Week 1 and Week 2 versions by improving the visual design using CSS.
+This Week 4 project rebuilds the Budget Tracker layout using CSS Grid and Flexbox.
 
 ## Technologies Used
 - HTML5
 - CSS3
+- CSS Grid
+- Flexbox
 - Google Fonts
+- CSS Custom Properties
 
-## Visual Design Features
+## Dashboard Features
 
-### Color Palette
-The project uses navy blue, teal green, light gray and white to create a consistent and professional financial dashboard appearance.
+### Sidebar Navigation
+Provides navigation links for the dashboard, categories, transactions, savings and settings.
 
-### Typography
-Poppins is used for headings to create a clear visual hierarchy.
-Open Sans is used for body text, forms and table content to improve readability.
+### Header
+Displays the dashboard title, welcome message and account information.
 
-### Expense Table
-The expense table uses a colored header, cell padding, borders and alternating row colors to make expense records easy to read.
+### Financial Category Cards
+Displays six financial categories:
+- Food
+- Transport
+- Rent
+- Entertainment
+- Savings
+- Utilities
 
-### Add Expense Form
-The form uses consistent input styling, rounded corners, spacing and a teal button.
+Each card contains static financial information and a progress indicator.
 
-### CSS Box Model
-Margin separates page sections.
-Padding creates space inside cards.
-Borders define the card boundaries.
-Border radius creates a modern appearance.
+### Recent Transactions
+Displays sample transactions and their amounts.
 
-### Card Layout
-The page heading, expense form, expense table and supporting sections have distinct backgrounds, borders and spacing.
+## CSS Techniques
+
+### CSS Grid
+Used to create the main dashboard structure and arrange the financial cards.
+
+### Flexbox
+Used to organize the sidebar navigation, header, profile, category cards and transaction rows.
+
+### CSS Custom Properties
+Defines reusable theme variables for colors, backgrounds, text and borders.
+
+### Responsive Design
+A media query below 768px changes the dashboard into a single-column layout.
+
+### Card Micro-interactions
+Cards use hover and keyboard focus effects with 200ms transitions.
+
+### Dark Theme
+Uses the user's system color preference to apply a dark theme by overriding CSS variables.
 
 ## Project Files
-- index.html: Defines the webpage structure.
-- style.css: Contains the visual design and styling.
+- index.html: Contains the dashboard structure and static content.
+- style.css: Contains the layout, colors, responsive rules and animations.
 - README.md: Explains the project and its features.
 
 ## Developer
