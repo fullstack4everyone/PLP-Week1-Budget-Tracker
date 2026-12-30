@@ -1,241 +1,351 @@
 
-/* Google Fonts */
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Open+Sans:wght@400;500;600&display=swap');
-
-/* Color Palette */
 :root {
-    --primary-color: #16324F;
+    --brand-color: #16324F;
     --accent-color: #0F9D8A;
+    --surface-color: #FFFFFF;
     --background-color: #F2F6FA;
-    --card-color: #FFFFFF;
-    --text-color: #334155;
-    --border-color: #D9E2EC;
-    --table-alternate: #EAF3F7;
-    --hover-color: #D7F3EC;
+    --primary-text: #263648;
+    --secondary-text: #718096;
+    --border-color: #DCE5ED;
+    --card-shadow: 0 4px 12px rgba(22, 50, 79, 0.06);
 }
 
-/* General Page Styling */
 * {
     box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 body {
     font-family: 'Open Sans', sans-serif;
-    background-color: var(--background-color);
-    color: var(--text-color);
-    margin: 0;
-    padding: 30px;
+    background: var(--background-color);
+    color: var(--primary-text);
     line-height: 1.6;
 }
 
-/* Main Heading Card */
-#page-header {
-    background-color: var(--primary-color);
+.dashboard {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+        "sidebar header"
+        "sidebar main";
+}
+
+/* Sidebar */
+
+.sidebar {
+    grid-area: sidebar;
+    background: var(--brand-color);
     color: white;
-    text-align: center;
-    padding: 35px;
-    margin-bottom: 25px;
-    border: 1px solid var(--primary-color);
-    border-radius: 16px;
-    box-shadow: 0 4px 12px rgba(22, 50, 79, 0.12);
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
 }
 
-#page-header h1 {
+.logo {
     font-family: 'Poppins', sans-serif;
-    font-size: 32px;
-    margin: 10px 0;
+    font-size: 25px;
 }
 
-#page-header p {
-    color: #DCE8F2;
-    margin: 0;
-}
-
-#page-header img {
-    border-radius: 50%;
-    border: 3px solid white;
-}
-
-/* Section Cards */
-.add-expense-section,
-.expenses-section,
-.help-section,
-.video-section {
-    background-color: var(--card-color);
-    padding: 25px;
-    margin: 25px 0;
-    border: 1px solid var(--border-color);
-    border-radius: 16px;
-    box-shadow: 0 4px 12px rgba(22, 50, 79, 0.06);
-}
-
-/* Section Headings */
-h2 {
-    font-family: 'Poppins', sans-serif;
-    color: var(--primary-color);
-    font-size: 24px;
-    margin-top: 0;
-    margin-bottom: 20px;
-    border-bottom: 2px solid var(--accent-color);
-    padding-bottom: 10px;
-}
-
-/* Form Layout */
-.add-expense-section form {
+.navigation {
     display: flex;
     flex-direction: column;
     gap: 12px;
 }
 
-label {
-    font-weight: 600;
-    color: var(--primary-color);
-}
-
-/* Form Inputs */
-input,
-select {
-    font-family: 'Open Sans', sans-serif;
-    font-size: 15px;
-    width: 100%;
-    padding: 12px 14px;
-    border: 1px solid var(--border-color);
+.nav-link {
+    color: #DCE8F2;
+    text-decoration: none;
+    padding: 12px 15px;
     border-radius: 8px;
-    background-color: #FAFCFE;
-    color: var(--text-color);
-    margin-bottom: 10px;
-    transition: border-color 0.2s, box-shadow 0.2s;
+    transition: background-color 200ms ease;
 }
 
-/* Input Focus */
-input:focus,
-select:focus {
-    outline: none;
-    border-color: var(--accent-color);
-    box-shadow: 0 0 0 3px rgba(15, 157, 138, 0.15);
-}
-
-/* Add Expense Button */
-button {
-    font-family: 'Poppins', sans-serif;
-    font-size: 15px;
-    font-weight: 600;
-    background-color: var(--accent-color);
-    color: white;
-    padding: 13px 20px;
-    border: none;
-    border-radius: 8px;
-    cursor: pointer;
-    margin-top: 10px;
-    transition: background-color 0.2s, transform 0.2s;
-}
-
-button:hover {
-    background-color: #087F70;
-    transform: translateY(-1px);
-}
-
-/* Expense Table */
-table {
-    width: 100%;
-    border-collapse: collapse;
-    border: 1px solid var(--border-color);
-    border-radius: 8px;
-    overflow: hidden;
-}
-
-/* Table Header */
-thead {
-    background-color: var(--primary-color);
+.nav-link:hover,
+.nav-link.active {
+    background: var(--accent-color);
     color: white;
 }
 
-th {
-    font-family: 'Poppins', sans-serif;
-    font-weight: 600;
-    padding: 15px;
-    text-align: left;
-    border: 1px solid var(--primary-color);
+.sidebar-footer {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    color: #DCE8F2;
+    font-size: 13px;
 }
 
-/* Table Data */
-td {
-    padding: 14px 15px;
-    border: 1px solid var(--border-color);
+/* Header */
+
+.header {
+    grid-area: header;
+    background: var(--surface-color);
+    padding: 22px 30px;
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.header h1,
+.summary h2,
+.transactions h2 {
+    font-family: 'Poppins', sans-serif;
+    color: var(--brand-color);
+}
+
+.header h1 {
+    font-size: 23px;
+}
+
+.header p,
+.summary p {
+    color: var(--secondary-text);
     font-size: 14px;
 }
 
-/* Alternating Row Colors */
-tbody tr:nth-child(even) {
-    background-color: var(--table-alternate);
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
 }
 
-tbody tr:nth-child(odd) {
-    background-color: white;
+.profile-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: var(--accent-color);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
 }
 
-/* Table Hover Effect */
-tbody tr:hover {
-    background-color: var(--hover-color);
+.profile strong,
+.profile small {
+    display: block;
 }
 
-/* Help Section */
-summary {
+.profile small {
+    color: var(--secondary-text);
+}
+
+/* Main content */
+
+.main-content {
+    grid-area: main;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.summary h2 {
+    font-size: 21px;
+}
+
+.month-label {
+    background: var(--surface-color);
+    border: 1px solid var(--border-color);
+    padding: 9px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+/* Dashboard cards */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.category-card {
+    background: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    padding: 22px;
+    box-shadow: var(--card-shadow);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: transform 200ms ease, box-shadow 200ms ease;
+}
+
+.category-card:hover,
+.category-card:focus {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgba(22, 50, 79, 0.13);
+}
+
+.category-card:focus {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 3px;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-icon {
+    font-size: 25px;
+}
+
+.card-label {
+    color: var(--secondary-text);
+    font-size: 13px;
+}
+
+.category-card h3 {
     font-family: 'Poppins', sans-serif;
-    font-weight: 600;
-    color: var(--primary-color);
-    cursor: pointer;
-    padding: 10px;
+    color: var(--brand-color);
+    font-size: 23px;
 }
 
-details p {
-    padding: 10px;
-    border-left: 3px solid var(--accent-color);
-    background-color: var(--background-color);
+.category-card p,
+.category-card small {
+    color: var(--secondary-text);
+    font-size: 13px;
 }
 
-/* Video Section */
-iframe {
-    max-width: 100%;
-    border: none;
+.progress {
+    height: 7px;
+    background: var(--background-color);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress span {
+    display: block;
+    height: 100%;
+    background: var(--accent-color);
     border-radius: 10px;
 }
 
-/* Footer */
-footer {
-    text-align: center;
-    color: #64748B;
-    padding: 20px;
-    margin-top: 25px;
+/* Transactions */
+
+.transactions {
+    background: var(--surface-color);
+    padding: 22px;
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    box-shadow: var(--card-shadow);
 }
 
-/* Responsive Design */
-@media (max-width: 600px) {
-    body {
-        padding: 12px;
+.transactions h2 {
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.transaction-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 13px 0;
+    border-bottom: 1px solid var(--border-color);
+    gap: 15px;
+}
+
+.transaction-row:last-child {
+    border-bottom: none;
+}
+
+.transaction-row strong {
+    color: var(--brand-color);
+}
+
+footer {
+    text-align: center;
+    color: var(--secondary-text);
+    font-size: 13px;
+    padding: 15px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 767px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto 1fr;
+        grid-template-areas:
+            "sidebar"
+            "header"
+            "main";
     }
 
-    #page-header {
-        padding: 20px;
+    .sidebar {
+        padding: 18px;
+        gap: 15px;
     }
 
-    #page-header h1 {
-        font-size: 24px;
+    .navigation {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 8px;
     }
 
-    .add-expense-section,
-    .expenses-section,
-    .help-section,
-    .video-section {
-        padding: 16px;
+    .nav-link {
+        padding: 8px 10px;
+        font-size: 13px;
     }
 
-    table {
-        font-size: 12px;
+    .sidebar-footer {
+        display: none;
     }
 
-    th,
-    td {
-        padding: 8px;
+    .header {
+        padding: 18px;
+        flex-wrap: wrap;
+    }
+
+    .header h1 {
+        font-size: 19px;
+    }
+
+    .main-content {
+        padding: 18px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .summary {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .profile {
+        margin-top: 5px;
+    }
+}
+
+/* Dark theme */
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --brand-color: #8BB8E8;
+        --accent-color: #25BFA8;
+        --surface-color: #1E293B;
+        --background-color: #111827;
+        --primary-text: #E5E7EB;
+        --secondary-text: #AAB7C8;
+        --border-color: #374151;
+        --card-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
     }
 }
