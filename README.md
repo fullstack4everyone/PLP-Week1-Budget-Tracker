@@ -2,64 +2,50 @@
 # SpendWise Dashboard
 
 ## Project Overview
-SpendWise is a personal finance dashboard designed to help users view and organize their monthly expenses.
+SpendWise is a personal budget tracking dashboard that helps users manage their monthly budgets, monitor expenses and calculate their remaining balance.
 
-This Week 4 project rebuilds the Budget Tracker layout using CSS Grid and Flexbox.
+This project introduces JavaScript to make the dashboard process user-provided financial information.
 
 ## Technologies Used
 - HTML5
 - CSS3
+- JavaScript
 - CSS Grid
 - Flexbox
 - Google Fonts
-- CSS Custom Properties
 
-## Dashboard Features
+## JavaScript Concepts Implemented
 
-### Sidebar Navigation
-Provides navigation links for the dashboard, categories, transactions, savings and settings.
+### Variables
+The project uses const and let to store the application name, monthly budget, total expenses and remaining balance.
 
-### Header
-Displays the dashboard title, welcome message and account information.
+### Data Types
+The application uses strings, numbers and Boolean values.
 
-### Financial Category Cards
-Displays six financial categories:
-- Food
-- Transport
-- Rent
-- Entertainment
-- Savings
-- Utilities
+### User Input
+JavaScript prompt() collects the user's monthly budget and total expenses.
 
-Each card contains static financial information and a progress indicator.
+### Calculations
+The application subtracts total expenses from the monthly budget to calculate the remaining balance.
 
-### Recent Transactions
-Displays sample transactions and their amounts.
+### Functions
+Reusable functions collect user information, calculate the remaining balance and display the results.
 
-## CSS Techniques
-
-### CSS Grid
-Used to create the main dashboard structure and arrange the financial cards.
-
-### Flexbox
-Used to organize the sidebar navigation, header, profile, category cards and transaction rows.
-
-### CSS Custom Properties
-Defines reusable theme variables for colors, backgrounds, text and borders.
-
-### Responsive Design
-A media query below 768px changes the dashboard into a single-column layout.
-
-### Card Micro-interactions
-Cards use hover and keyboard focus effects with 200ms transitions.
-
-### Dark Theme
-Uses the user's system color preference to apply a dark theme by overriding CSS variables.
+### Console Output
+The application displays the budget, expenses, remaining balance and budget status in the browser console.
 
 ## Project Files
-- index.html: Contains the dashboard structure and static content.
-- style.css: Contains the layout, colors, responsive rules and animations.
+- index.html: Contains the dashboard structure.
+- style.css: Controls the dashboard design and responsive layout.
+- script.js: Handles user input and budget calculations.
 - README.md: Explains the project and its features.
+
+## How to Run
+1. Open index.html in a web browser.
+2. Enter your monthly budget when prompted.
+3. Enter your total expenses.
+4. Open the browser Developer Tools.
+5. Select Console to view your budget results.
 
 ## Developer
 Mohamed Sirad Farah
