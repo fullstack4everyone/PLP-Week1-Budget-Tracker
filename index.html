@@ -4,164 +4,166 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SpendWise Dashboard</title>
+    <title>SpendWise Interactive Dashboard</title>
+
     <link rel="stylesheet" href="style.css">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <script src="script.js" defer></script>
 </head>
 <body>
 
-    <div class="dashboard">
+<div class="dashboard">
 
-        <aside class="sidebar">
-            <h2 class="logo">SpendWise</h2>
+    <aside class="sidebar">
+        <h2 class="logo">SpendWise</h2>
 
-            <nav class="navigation">
-                <a href="#overview" class="nav-link active">Dashboard</a>
-                <a href="#categories" class="nav-link">Categories</a>
-                <a href="#transactions" class="nav-link">Transactions</a>
-                <a href="#savings" class="nav-link">Savings</a>
-                <a href="#settings" class="nav-link">Settings</a>
-            </nav>
+        <nav class="navigation">
+            <a href="#overview" class="nav-link active">Dashboard</a>
+            <a href="#categories" class="nav-link">Categories</a>
+            <a href="#add-expense" class="nav-link">Add Expense</a>
+            <a href="#transactions" class="nav-link">Transactions</a>
+        </nav>
 
-            <div class="sidebar-footer">
-                <p>Personal Finance</p>
-                <span>Manage your money wisely.</span>
-            </div>
-        </aside>
+        <div class="sidebar-footer">
+            <p>Personal Finance</p>
+            <span>Manage your money wisely.</span>
+        </div>
+    </aside>
 
-        <header class="header">
+    <header class="header">
+        <div>
+            <h1>Dashboard Overview</h1>
+            <p>Track your budget and manage your expenses.</p>
+        </div>
+
+        <div class="profile">
+            <span class="profile-icon">SW</span>
             <div>
-                <h1>Dashboard Overview</h1>
-                <p>Welcome back! Here is your financial summary.</p>
+                <strong>SpendWise User</strong>
+                <small>Personal Budget</small>
             </div>
+        </div>
+    </header>
 
-            <div class="profile">
-                <span class="profile-icon">SF</span>
-                <div>
-                    <strong>My Account</strong>
-                    <small>Personal Budget</small>
-                </div>
+    <main class="main-content" id="overview">
+
+        <section class="summary">
+            <div>
+                <h2>Your Spending Overview</h2>
+                <p>Monitor your budget and spending in real time.</p>
             </div>
-        </header>
+        </section>
 
-        <main class="main-content" id="overview">
+        <section class="budget-section">
+            <h2>Set Monthly Budget</h2>
 
-            <section class="summary">
-                <div>
-                    <h2>Your Spending Overview</h2>
-                    <p>Track your monthly expenses and savings.</p>
+            <form id="budget-form">
+                <label for="budget-input">Monthly Budget (KES)</label>
+                <input type="number" id="budget-input" min="0" step="0.01" placeholder="Enter your budget" required>
+
+                <button type="submit">Save Budget</button>
+            </form>
+        </section>
+
+        <section class="card-grid" id="categories">
+
+            <article class="category-card">
+                <div class="card-top">
+                    <span class="card-icon">💰</span>
+                    <span class="card-label">Monthly Budget</span>
                 </div>
-                <span class="month-label">December 2026</span>
-            </section>
+                <h3 id="budget-display">KES 0.00</h3>
+                <p>Your spending limit</p>
+            </article>
 
-            <section class="card-grid" id="categories">
-
-                <article class="category-card" tabindex="0">
-                    <div class="card-top">
-                        <span class="card-icon">🍽️</span>
-                        <span class="card-label">Food</span>
-                    </div>
-                    <h3>KES 8,500</h3>
-                    <p>Monthly spending</p>
-                    <div class="progress">
-                        <span style="width: 70%"></span>
-                    </div>
-                    <small>70% of budget used</small>
-                </article>
-
-                <article class="category-card" tabindex="0">
-                    <div class="card-top">
-                        <span class="card-icon">🚌</span>
-                        <span class="card-label">Transport</span>
-                    </div>
-                    <h3>KES 4,200</h3>
-                    <p>Monthly spending</p>
-                    <div class="progress">
-                        <span style="width: 45%"></span>
-                    </div>
-                    <small>45% of budget used</small>
-                </article>
-
-                <article class="category-card" tabindex="0">
-                    <div class="card-top">
-                        <span class="card-icon">🏠</span>
-                        <span class="card-label">Rent</span>
-                    </div>
-                    <h3>KES 15,000</h3>
-                    <p>Monthly spending</p>
-                    <div class="progress">
-                        <span style="width: 100%"></span>
-                    </div>
-                    <small>100% of budget used</small>
-                </article>
-
-                <article class="category-card" tabindex="0">
-                    <div class="card-top">
-                        <span class="card-icon">🎬</span>
-                        <span class="card-label">Entertainment</span>
-                    </div>
-                    <h3>KES 2,500</h3>
-                    <p>Monthly spending</p>
-                    <div class="progress">
-                        <span style="width: 35%"></span>
-                    </div>
-                    <small>35% of budget used</small>
-                </article>
-
-                <article class="category-card" tabindex="0" id="savings">
-                    <div class="card-top">
-                        <span class="card-icon">💰</span>
-                        <span class="card-label">Savings</span>
-                    </div>
-                    <h3>KES 6,000</h3>
-                    <p>Monthly savings</p>
-                    <div class="progress">
-                        <span style="width: 60%"></span>
-                    </div>
-                    <small>60% of savings target</small>
-                </article>
-
-                <article class="category-card" tabindex="0">
-                    <div class="card-top">
-                        <span class="card-icon">💡</span>
-                        <span class="card-label">Utilities</span>
-                    </div>
-                    <h3>KES 3,800</h3>
-                    <p>Monthly spending</p>
-                    <div class="progress">
-                        <span style="width: 50%"></span>
-                    </div>
-                    <small>50% of budget used</small>
-                </article>
-
-            </section>
-
-            <section class="transactions" id="transactions">
-                <h2>Recent Transactions</h2>
-                <div class="transaction-row">
-                    <span>Groceries</span>
-                    <strong>KES 2,000</strong>
+            <article class="category-card">
+                <div class="card-top">
+                    <span class="card-icon">💳</span>
+                    <span class="card-label">Total Expenses</span>
                 </div>
-                <div class="transaction-row">
-                    <span>Transport fare</span>
-                    <strong>KES 500</strong>
+                <h3 id="expenses-display">KES 0.00</h3>
+                <p>Total recorded spending</p>
+            </article>
+
+            <article class="category-card">
+                <div class="card-top">
+                    <span class="card-icon">🏦</span>
+                    <span class="card-label">Remaining Balance</span>
                 </div>
-                <div class="transaction-row">
-                    <span>Electricity bill</span>
-                    <strong>KES 1,200</strong>
-                </div>
-            </section>
+                <h3 id="balance-display">KES 0.00</h3>
+                <p>Money left in your budget</p>
+            </article>
 
-            <footer>
-                <p>SpendWise Personal Budget Tracker | 2026</p>
-            </footer>
+        </section>
 
-        </main>
-    </div>
+        <section class="budget-status">
+            <h2>Budget Status</h2>
+            <p id="status-message">Set your budget and add expenses to begin.</p>
+        </section>
 
-<script src="script.js"></script>
+        <section class="budget-section" id="add-expense">
+            <h2>Add New Expense</h2>
+
+            <form id="expense-form">
+
+                <label for="expense-name">Expense Name</label>
+                <input type="text" id="expense-name" placeholder="e.g. Groceries" required>
+
+                <label for="expense-amount">Amount (KES)</label>
+                <input type="number" id="expense-amount" min="0.01" step="0.01" placeholder="Enter amount" required>
+
+                <label for="expense-category">Category</label>
+                <select id="expense-category" required>
+                    <option value="">Select Category</option>
+                    <option value="Food">Food</option>
+                    <option value="Transport">Transport</option>
+                    <option value="Rent">Rent</option>
+                    <option value="Entertainment">Entertainment</option>
+                    <option value="Savings">Savings</option>
+                    <option value="Utilities">Utilities</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="expense-date">Date</label>
+                <input type="date" id="expense-date" required>
+
+                <button type="submit">Add Expense</button>
+            </form>
+        </section>
+
+        <section class="transactions" id="transactions">
+            <h2>Expense Records</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Amount</th>
+                            <th>Category</th>
+                            <th>Date</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="expense-list">
+                        <tr>
+                            <td colspan="5">No expenses added yet.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <footer>
+            <p>SpendWise Personal Budget Tracker</p>
+        </footer>
+
+    </main>
+</div>
 
 </body>
 </html>
