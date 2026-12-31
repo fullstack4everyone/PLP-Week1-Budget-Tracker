@@ -1,72 +1,62 @@
+# SpendWise Personal Budget Tracker
 
-# SpendWise Interactive Budget Tracker
+## Project Description
 
-## Project Overview
+SpendWise is a personal budget and expense tracking application that helps users manage their monthly budgets, record expenses, monitor spending, and calculate their remaining balance.
 
-SpendWise is a personal budgeting application that helps users set a monthly budget, record expenses, track spending and calculate their remaining balance.
-
-This project introduces JavaScript interactivity to the dashboard.
-
-## Features
-
-- Set a monthly budget.
-- Add expenses with a name, amount, category and date.
-- View expense records in a table.
-- Calculate total expenses automatically.
-- Display the remaining budget.
-- Receive feedback when spending is within or over budget.
-- Delete expense records.
-- Update dashboard information after user actions.
-
-## JavaScript Concepts Implemented
-
-### Variables
-The application uses let to store the monthly budget and const to store the expense array and HTML element references.
-
-### Conditional Statements
-If and else statements check whether the budget is missing, exceeded, fully used or still available.
-
-### Arrays
-An array named expenses stores multiple expense records. Each record is represented by an object containing its name, amount, category and date.
-
-### Loops
-A for loop calculates the total expenses and another loop displays all expense records on the webpage.
-
-### DOM Manipulation
-JavaScript selects HTML elements and updates their text content. It creates table rows and cells dynamically to display expense information.
-
-### Event Listeners
-Event listeners handle budget form submissions, expense form submissions and delete button clicks.
-
-### Functions
-Reusable functions calculate total expenses, calculate the remaining balance, update the budget status, format money and display expense records.
+The application provides an interactive dashboard that displays financial information and updates based on user actions.
 
 ## Technologies Used
-- HTML5
-- CSS3
-- JavaScript
-- CSS Grid
-- Flexbox
+
+- HTML5 for website structure
+- CSS3 for styling and responsive design
+- JavaScript for calculations and interactivity
+- CSS Grid and Flexbox for page layout
+- Git for version control
+- GitHub for project hosting
+- Netlify for website deployment
+
+## GitHub Repository
+
+https://github.com/fullstack4everyone/PLP-Week1-Budget-Tracker
+
+## Live Netlify Website
+
+https://siradco-spendwise.netlify.app
+
+## Deployment Process Summary
+
+1. Organized the SpendWise project files in a single folder.
+2. Uploaded the project to a public GitHub repository.
+3. Connected the GitHub repository to Netlify.
+4. Configured the main branch for automatic deployment.
+5. Deployed the website using Netlify.
+6. Set a custom Netlify site name.
+7. Tested automatic deployment by updating the project and pushing changes to GitHub.
+8. Verified that the updated website was accessible online.
+
+## Challenges Encountered During Deployment
+
+One challenge was synchronizing the local project with the existing GitHub repository. This was resolved by pulling the remote changes and updating the local project.
+
+Another challenge was configuring Netlify to publish the project correctly. This was resolved by connecting the correct GitHub repository and using the project root as the publishing directory.
+
+## Lessons Learned
+
+- How to publish a website using Netlify.
+- How to connect GitHub with Netlify.
+- How automatic deployment works.
+- How to manage project updates using Git.
+- How to test a live website.
+- How to verify that HTML, CSS, and JavaScript load correctly online.
 
 ## Project Files
-- index.html: Dashboard structure and forms.
-- style.css: Dashboard design and responsive layout.
-- script.js: Budget calculations, expense records and interactive behavior.
-- README.md: Project documentation.
 
-## How to Run
-1. Open index.html in a web browser.
-2. Enter your monthly budget and click Save Budget.
-3. Fill in the expense form.
-4. Click Add Expense.
-5. View the updated dashboard and expense table.
-6. Use the Delete button to remove an expense.
-
-## Challenges and Solutions
-
-One challenge was updating the dashboard whenever expense records changed.
-
-This was solved by creating reusable functions that calculate totals, display records and refresh the dashboard after adding or deleting expenses.
+- index.html: Contains the website structure.
+- style.css: Controls website styling and responsive layout.
+- script.js: Handles budget calculations and expense management.
+- README.md: Documents the project and deployment process.
 
 ## Developer
+
 Mohamed Sirad Farah
