@@ -335,6 +335,138 @@ footer {
     }
 }
 
+/* Interactive Budget Forms */
+
+.budget-section,
+.budget-status {
+    background: var(--surface-color);
+    padding: 25px;
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    box-shadow: var(--card-shadow);
+}
+
+.budget-section h2,
+.budget-status h2 {
+    font-family: 'Poppins', sans-serif;
+    color: var(--brand-color);
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.budget-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.budget-section label {
+    color: var(--primary-text);
+    font-weight: 600;
+}
+
+.budget-section input,
+.budget-section select {
+    width: 100%;
+    padding: 12px;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 15px;
+    color: var(--primary-text);
+    background: var(--background-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+
+.budget-section input:focus,
+.budget-section select:focus {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 2px;
+}
+
+.budget-section button {
+    padding: 12px 18px;
+    background: var(--accent-color);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 200ms ease, box-shadow 200ms ease;
+}
+
+.budget-section button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(15, 157, 138, 0.2);
+}
+
+.budget-status p {
+    color: var(--secondary-text);
+    font-weight: 600;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.transactions table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.transactions th,
+.transactions td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid var(--border-color);
+}
+
+.transactions th {
+    background: var(--brand-color);
+    color: white;
+}
+
+.transactions tbody tr:nth-child(even) {
+    background: var(--background-color);
+}
+
+.delete-button {
+    background: #DC3545;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 7px 10px;
+    cursor: pointer;
+}
+
+.delete-button:hover {
+    background: #B02A37;
+}
+
+.status-warning {
+    color: #DC3545 !important;
+}
+
+.status-good {
+    color: var(--accent-color) !important;
+}
+
+@media (max-width: 767px) {
+    .budget-section,
+    .budget-status {
+        padding: 18px;
+    }
+
+    .transactions th,
+    .transactions td {
+        padding: 9px;
+        font-size: 13px;
+    }
+}
+
+
 /* Dark theme */
 
 @media (prefers-color-scheme: dark) {
